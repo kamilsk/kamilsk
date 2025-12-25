@@ -17,7 +17,8 @@ project ideas to life, while staying close to the code.
 
 | Date         | Project                     | Releases                           | Notes                                     |
 |:-------------|:----------------------------|:-----------------------------------|:------------------------------------------|
-| 2026-11-30   | 🪢 [harness][]              | [v0.2.2][lh022]                    | Codex sessions recorded, or told why      |
+| 2026-11-30   | 🪢 [harness][]              | [v0.2.2][lh022]                    | Codex sessions recorded, or told why not  |
+| ↳            | 📅 [reminders][]            | [v0.1.0][tr010]                    | Deadline windows for you and your agents  |
 | 2026-11-29   | 🪢 [harness][]              | [v0.2.0][lh020], [v0.2.1][lh021]   | Verdict card, steady setup                |
 | 2026-11-28   | 🪢 [harness][]              | [v0.1.0][lh010], [v0.1.1][lh011]   | Your verdict on every agent session       |
 | 2026-11-27   | 👨‍🔧 [maintainer][]           | [v0.6.2][om062]                    | Bounded status, readable histogram        |
@@ -65,6 +66,7 @@ project ideas to life, while staying close to the code.
 [maintainer]:           https://github.com/octomation/maintainer
 [octomation/go-module]: https://github.com/octomation/go-module
 [pulse]:                https://github.com/octomation/pulse
+[reminders]:            https://github.com/tact-app/reminders
 [research/indexit]:     https://github.com/octolaba/indexit
 [research/obsidian]:    https://github.com/octolaba/obsidian
 [skills]:               https://github.com/octolab/skills
@@ -125,6 +127,7 @@ project ideas to life, while staying close to the code.
 [ova010]: https://github.com/octomation/vanity-action/releases/tag/v0.1.0
 [ss010]:  https://github.com/withsparkle/service/releases/tag/v0.1.0
 [ss031]:  https://github.com/withsparkle/service/releases/tag/v0.3.1
+[tr010]:  https://github.com/tact-app/reminders/releases/tag/v0.1.0
 [tw030]:  https://github.com/tact-app/web/releases/tag/v0.3.0
 [tw040]:  https://github.com/tact-app/web/releases/tag/v0.4.0
 
