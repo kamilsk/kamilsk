@@ -17,6 +17,7 @@ project ideas to life, while staying close to the code.
 
 | Date         | Project                     | Releases                           | Notes                                     |
 |:-------------|:----------------------------|:-----------------------------------|:------------------------------------------|
+| 2026-11-30   | 🪢 [harness][]              | [v0.2.2][lh022]                    | Codex sessions recorded, or told why      |
 | 2026-11-29   | 🪢 [harness][]              | [v0.2.0][lh020], [v0.2.1][lh021]   | Verdict card, steady setup                |
 | 2026-11-28   | 🪢 [harness][]              | [v0.1.0][lh010], [v0.1.1][lh011]   | Your verdict on every agent session       |
 | 2026-11-27   | 👨‍🔧 [maintainer][]           | [v0.6.2][om062]                    | Bounded status, readable histogram        |
@@ -79,6 +80,7 @@ project ideas to life, while staying close to the code.
 [lh011]:  https://github.com/lifeosm/harness/releases/tag/v0.1.1
 [lh020]:  https://github.com/lifeosm/harness/releases/tag/v0.2.0
 [lh021]:  https://github.com/lifeosm/harness/releases/tag/v0.2.1
+[lh022]:  https://github.com/lifeosm/harness/releases/tag/v0.2.2
 [ob020]:  https://github.com/octomation/breakout/releases/tag/v0.2.0
 [oi010]:  https://github.com/octopot/indexit/releases/tag/v0.1.0
 [oi011]:  https://github.com/octopot/indexit/releases/tag/v0.1.1
