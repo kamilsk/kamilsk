@@ -17,6 +17,7 @@ project ideas to life, while staying close to the code.
 
 | Date         | Project                     | Releases                           | Notes                                     |
 |:-------------|:----------------------------|:-----------------------------------|:------------------------------------------|
+| 2026-11-28   | 🪢 [harness][]              | [v0.1.0][lh010], [v0.1.1][lh011]   | Your verdict on every agent session       |
 | 2026-11-27   | 👨‍🔧 [maintainer][]           | [v0.6.2][om062]                    | Bounded status, readable histogram        |
 | ↳            | 📦 [install-action][]       | [v0.1.0][oia010]                   | Releases write their own curl installer   |
 | 2026-11-26   | 👨‍🔧 [maintainer][]           | [v0.6.0][om060], [v0.6.1][om061]   | Reviews in one form, from your agent      |
@@ -56,6 +57,7 @@ project ideas to life, while staying close to the code.
 
 <!-- projects -->
 [breakout]:             https://github.com/octomation/breakout
+[harness]:              https://github.com/lifeosm/harness
 [indexit]:              https://github.com/octopot/indexit
 [install-action]:       https://github.com/octomation/install-action
 [maintainer]:           https://github.com/octomation/maintainer
@@ -72,6 +74,8 @@ project ideas to life, while staying close to the code.
 [vanity-action]:        https://github.com/octomation/vanity-action
 
 <!-- releases -->
+[lh010]:  https://github.com/lifeosm/harness/releases/tag/v0.1.0
+[lh011]:  https://github.com/lifeosm/harness/releases/tag/v0.1.1
 [ob020]:  https://github.com/octomation/breakout/releases/tag/v0.2.0
 [oi010]:  https://github.com/octopot/indexit/releases/tag/v0.1.0
 [oi011]:  https://github.com/octopot/indexit/releases/tag/v0.1.1
