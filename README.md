@@ -15,6 +15,15 @@ project ideas to life, while staying close to the code.
 
 ## Latest contributions
 
+<a href="https://kamil.samigullin.info/">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="https://kamil.samigullin.info/github/flight-log-dark-compact.svg">
+    <source media="(max-width: 600px)" srcset="https://kamil.samigullin.info/github/flight-log-light-compact.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://kamil.samigullin.info/github/flight-log-dark.svg">
+    <img alt="Flight log: how often releases ship, the climb since liftoff, the latest releases and the fleet" src="https://kamil.samigullin.info/github/flight-log-light.svg">
+  </picture>
+</a>
+
 | Date         | Project                     | Releases                           | Notes                                     |
 |:-------------|:----------------------------|:-----------------------------------|:------------------------------------------|
 | 2026-12-01   | 🍻 [brew-action][]          | [v0.1.0][oba010]                   | Releases publish their own tap Formula    |
