@@ -18,6 +18,7 @@ project ideas to life, while staying close to the code.
 | Date         | Project                     | Releases                           | Notes                                     |
 |:-------------|:----------------------------|:-----------------------------------|:------------------------------------------|
 | 2026-12-01   | 🍻 [brew-action][]          | [v0.1.0][oba010]                   | Releases publish their own tap Formula    |
+| ↳            | 📦 [install-action][]       | [v0.2.0][oia020]                   | Gate first, every release brings its card |
 | 2026-11-30   | 🪢 [harness][]              | [v0.2.2][lh022]                    | Codex sessions recorded, or told why not  |
 | ↳            | 📅 [reminders][]            | [v0.1.0][tr010]                    | Deadline windows for you and your agents  |
 | 2026-11-29   | 🪢 [harness][]              | [v0.2.0][lh020], [v0.2.1][lh021]   | Verdict card, steady setup                |
@@ -127,6 +128,7 @@ project ideas to life, while staying close to the code.
 [ogm100]: https://github.com/octomation/go-module/releases/tag/v1.0.0
 [oba010]: https://github.com/octomation/brew-action/releases/tag/v0.1.0
 [oia010]: https://github.com/octomation/install-action/releases/tag/v0.1.0
+[oia020]: https://github.com/octomation/install-action/releases/tag/v0.2.0
 [ova010]: https://github.com/octomation/vanity-action/releases/tag/v0.1.0
 [ss010]:  https://github.com/withsparkle/service/releases/tag/v0.1.0
 [ss031]:  https://github.com/withsparkle/service/releases/tag/v0.3.1
